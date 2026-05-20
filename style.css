@@ -1,0 +1,35 @@
+﻿/* Estilos para ocultar scrollbars estéticamente */
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    @media print {
+      .print\:hidden {
+        display: none !important;
+      }
+
+      .print\:block {
+        display: block !important;
+      }
+
+      .print\:border-black {
+        border-color: #000000 !important;
+      }
+
+      .print\:border-solid {
+        border-style: solid !important;
+      }
+
+      .print\:border-dashed {
+        border-style: dashed !important;
+      }
+
+      .print\:text-black {
+        color: #000000 !important;
+      }
+    }
